@@ -2,6 +2,8 @@
 
 シンプルで高精度なオンライン・ストップウォッチ。ビルド不要の静的サイト（HTML / CSS / Vanilla JS）。
 
+**公開URL: https://stopwatch-web.yoheiarihara.workers.dev**
+
 ## 機能
 
 - ミリ秒（1/100秒）表示のスタート / ストップ / 再開 / リセット
