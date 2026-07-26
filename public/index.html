@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stopwatch — シンプルなストップウォッチ</title>
+<meta name="description" content="ラップ計測もできる、シンプルで高精度なオンライン・ストップウォッチ。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏱️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1 class="title">Stopwatch</h1>
+
+  <div class="display" role="timer">
+    <span id="main-time">00:00</span><span class="ms" id="main-ms">.00</span>
+  </div>
+
+  <div class="controls">
+    <button id="lap" class="btn btn-ghost" disabled>ラップ</button>
+    <button id="toggle" class="btn btn-primary">スタート</button>
+    <button id="reset" class="btn btn-ghost" disabled>リセット</button>
+  </div>
+
+  <ol id="laps" class="laps" aria-label="ラップ一覧"></ol>
+
+  <p class="hint"><kbd>Space</kbd> スタート/ストップ ・ <kbd>L</kbd> ラップ ・ <kbd>R</kbd> リセット</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
